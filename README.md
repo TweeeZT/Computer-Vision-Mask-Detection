@@ -8,6 +8,4 @@ Proyek ini adalah klasifikasi gambar untuk mendeteksi penggunaan masker:
 Model dilatih menggunakan TensorFlow, dikonversi ke **TFLite** dan **TensorFlow.js**
 
 ## Author
-Name : Cahya Abdurrahman
-
-Email : cahyaabd@upi.edu
+Name : TweeeZT
